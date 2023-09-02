@@ -9,7 +9,7 @@ Aqui na Wiki do FitFlow, você encontrará informações detalhadas sobre divers
 1. [Visão Geral do Projeto](https://github.com/fullstackclub-labs/fitflow/wiki/Vis%C3%A3o-Geral-do-Projeto)
    - Saiba mais sobre o propósito e os objetivos do projeto FitFlow. Veja também as principais funcionalidades oferecidas pela aplicação, desde a criação de planos de treino até a visualização de estatísticas.
 
-2. [MVP - Funcionalidades Iniciais](https://github.com/fullstackclub-labs/fitflow/wiki/MVP-%E2%80%90-Funcionalidades-Iniciais)
+2. [MVP - Funcionalidades Iniciais](https://github.com/fullstackclub-labs/fitflow/wiki/%F0%9F%92%A1-MVP-%E2%80%90-Funcionalidades-Iniciais)
    - Veja as funcionalidades que implementaremos na primeira versão do projeto.
 
 3. [Tecnologias Utilizadas](https://github.com/fullstackclub-labs/fitflow/wiki/Tecnologias-Utilizadas)
