@@ -36,19 +36,6 @@ A aplicação manterá um histórico completo dos planos de treino concluídos, 
 
 Os usuários terão a opção de compartilhar seus planos de treino com outros usuários da plataforma, promovendo a colaboração e o apoio mútuo na busca por objetivos de condicionamento físico.
 
-# Tecnologias Utilizadas
-
-A aplicação será desenvolvida utilizando as seguintes tecnologias:
-
-* **Frontend e Backend:** Ambos serão implementados simultaneamente usando o Next.js 13, um framework React que oferece renderização do lado do servidor e ótimo suporte para criação de aplicações completas. Essa abordagem permitirá um desenvolvimento mais integrado e eficiente.
-
-* **Autenticação:** A autenticação dos usuários será feita utilizando o Next Auth, com suporte inicial para autenticação através do Google.
-
-* **Design e Componentes:** O design e os estilos serão implementados com o auxílio do Tailwind CSS e shadcn/ui para componentes de interface, garantindo uma aparência moderna e responsiva.
-
-* **Banco de Dados:** Será utilizado o banco de dados Postgres em conjunto com o Prisma como ORM (Object-Relational Mapping) para interação eficiente com o banco de dados.
-
-
 # Conclusão
 
 O FitFlow visa fornecer uma plataforma eficaz e amigável para que os usuários possam criar, gerenciar e acompanhar seus planos de treino personalizados. Ao oferecer recursos como acompanhamento de progresso, personalização de exercícios e visualização detalhada, a aplicação pretende ser uma ferramenta valiosa para pessoas em busca de melhorar sua saúde e condicionamento físico. Com a possibilidade de expansão para análise de dados e colaboração entre usuários, a aplicação tem o potencial de se tornar uma parte importante da jornada de condicionamento físico de muitos indivíduos.
