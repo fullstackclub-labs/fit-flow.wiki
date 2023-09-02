@@ -19,11 +19,11 @@ Aqui na Wiki do FitFlow, você encontrará informações detalhadas sobre divers
 
 Você é bem-vindo para contribuir para a Wiki do FitFlow! Caso queira adicionar informações, correções ou novos tópicos, siga estas etapas:
 
-1. Faça um fork deste repositório.
-2. Crie uma branch para suas alterações: `git checkout -b minha-contribuicao`.
+1. Faça um clone deste repositório
+2. Crie um branch para as suas alterações: `git checkout -b minha-contribuicao`.
 3. Faça suas modificações e adições.
-4. Commit suas mudanças: `git commit -m 'Adiciona informações sobre [assunto]'`.
-5. Push para o seu fork: `git push origin minha-contribuicao`.
+4. Faça commits das suas mudanças: `git commit -m 'Adiciona novos recursos'`.
+5. Faça um push para o seu branch: `git push origin minha-contribuicao`.
 6. Abra um pull request neste repositório.
 
 Agradecemos por contribuir para a Wiki do FitFlow e ajudar a tornar este projeto ainda mais valioso para a comunidade!
