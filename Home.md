@@ -12,7 +12,7 @@ Aqui na Wiki do FitFlow, você encontrará informações detalhadas sobre divers
 2. [MVP - Funcionalidades Iniciais](https://github.com/fullstackclub-labs/fitflow/wiki/03.-MVP-%E2%80%90-Funcionalidades-Iniciais)
    - Veja as funcionalidades que implementaremos na primeira versão do projeto.
 
-3. [Tecnologias Utilizadas](https://github.com/fullstackclub-labs/fitflow/wiki/Tecnologias-Utilizadas)
+3. [Tecnologias Utilizadas](https://github.com/fullstackclub-labs/fitflow/wiki/02.-Tecnologias-Utilizadas)
    - Conheça as tecnologias e ferramentas escolhidas para o desenvolvimento do FitFlow, incluindo frontend, backend e autenticação.
 
 # Como Contribuir
