@@ -1,6 +1,6 @@
 # Introdução
 
-A aplicação de Planos de Treino tem como objetivo fornecer aos usuários uma plataforma para criar, compartilhar e gerenciar seus planos de treino personalizados. Os usuários poderão criar planos de treino detalhados, acompanhar seu progresso e histórico de treinos, e até mesmo visualizar estatísticas por meio de gráficos. A aplicação visa proporcionar uma experiência intuitiva e eficaz para ajudar os usuários a atingirem seus objetivos de condicionamento físico.
+O FitFlow tem como objetivo fornecer aos usuários uma plataforma para criar, compartilhar e gerenciar seus planos de treino personalizados. Os usuários poderão criar planos de treino detalhados, acompanhar seu progresso e histórico de treinos, e até mesmo visualizar estatísticas por meio de gráficos. A aplicação visa proporcionar uma experiência intuitiva e eficaz para ajudar os usuários a atingirem seus objetivos de condicionamento físico.
 
 # Funcionalidades Principais
 
@@ -40,9 +40,9 @@ Os usuários terão a opção de compartilhar seus planos de treino com outros u
 
 A aplicação será desenvolvida utilizando as seguintes tecnologias:
 
-* ** Frontend e Backend:** Ambos serão implementados simultaneamente usando o Next.js 13, um framework React que oferece renderização do lado do servidor e ótimo suporte para criação de aplicações completas. Essa abordagem permitirá um desenvolvimento mais integrado e eficiente.
+* **Frontend e Backend:** Ambos serão implementados simultaneamente usando o Next.js 13, um framework React que oferece renderização do lado do servidor e ótimo suporte para criação de aplicações completas. Essa abordagem permitirá um desenvolvimento mais integrado e eficiente.
 
-* ** Autenticação:** A autenticação dos usuários será feita utilizando o Next Auth, com suporte inicial para autenticação através do Google.
+* **Autenticação:** A autenticação dos usuários será feita utilizando o Next Auth, com suporte inicial para autenticação através do Google.
 
 * **Design e Componentes:** O design e os estilos serão implementados com o auxílio do Tailwind CSS e shadcn/ui para componentes de interface, garantindo uma aparência moderna e responsiva.
 
