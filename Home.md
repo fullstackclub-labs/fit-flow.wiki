@@ -31,12 +31,3 @@ Você é bem-vindo para contribuir para a Wiki do FitFlow! Caso queira adicionar
 6. Abra um pull request neste repositório.
 
 Agradecemos por contribuir para a Wiki do FitFlow e ajudar a tornar este projeto ainda mais valioso para a comunidade!
-
-## Contato
-
-Caso tenha alguma pergunta ou sugestão relacionada à Wiki ou ao projeto FitFlow em geral, sinta-se à vontade para entrar em contato conosco através dos seguintes meios:
-
-- Email: fitflow@example.com
-- Issue Tracker: [GitHub Issues](https://github.com/seu-usuario/fitflow/issues)
-
-Aproveite a Wiki para obter insights e informações sobre o FitFlow, e esperamos que esta aplicação seja uma ferramenta útil para suas metas de condicionamento físico!
