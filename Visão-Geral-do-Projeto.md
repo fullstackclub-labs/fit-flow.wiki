@@ -4,7 +4,8 @@ A aplicação de Planos de Treino tem como objetivo fornecer aos usuários uma p
 
 # Funcionalidades Principais
 
-1. Autenticação e Registro de Usuários
+## 1. Autenticação e Registro de Usuários
+
 A aplicação permitirá que os usuários criem contas individuais, façam login de forma segura e gerenciem suas informações de perfil.
 
 ## 2. Criação e Gerenciamento de Planos de Treino
