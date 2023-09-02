@@ -1,5 +1,3 @@
-## Primeira Versão do Projeto - Funcionalidades Iniciais
-
 Na primeira versão do projeto, focaremos na implementação das seguintes funcionalidades principais:
 
 ### 1. Autenticação e Registro de Usuários
