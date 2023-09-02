@@ -25,6 +25,8 @@ Na primeira versão do projeto, focaremos na implementação das seguintes funci
 
 As funcionalidades mencionadas acima representam o escopo da primeira versão do projeto. O acompanhamento de progresso, conforme mencionado, não será incluído nesta versão inicial, mas será considerado para desenvolvimentos futuros. Conforme o tempo passar e a aplicação ganhar tração, planejamos continuar o desenvolvimento, expandindo e aprimorando suas capacidades. Algumas das funcionalidades que poderão ser adicionadas em versões futuras incluem:
 
+- Possibilidade de marcar um plano de treino como ativo
+- Possibilidade de marcar os dias de um plano de treino como concluídos
 - Histórico completo de planos de treino concluídos.
 - Geração de estatísticas e gráficos para análise de desempenho.
 - Maior flexibilidade na personalização de exercícios e planos de treino.
