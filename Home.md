@@ -1,8 +1,8 @@
-# Sobre o Projeto
+# Sobre o Projeto 🏋️‍♂️
 
 O FitFlow é uma aplicação voltada para o gerenciamento de planos de treino personalizados. Com o FitFlow, os usuários podem criar, compartilhar e monitorar seus planos de treino de maneira eficaz e conveniente. A aplicação oferece uma variedade de recursos que ajudam os usuários a alcançar seus objetivos de condicionamento físico de forma personalizada e organizada.
 
-# Conteúdo da Wiki
+# Conteúdo da Wiki 📚
 
 Aqui na Wiki do FitFlow, você encontrará informações detalhadas sobre diversos aspectos do projeto. Navegue pelos tópicos abaixo para obter insights sobre as funcionalidades, tecnologias utilizadas e diretrizes de desenvolvimento:
 
@@ -15,15 +15,15 @@ Aqui na Wiki do FitFlow, você encontrará informações detalhadas sobre divers
 3. [Tecnologias Utilizadas](https://github.com/fullstackclub-labs/fitflow/wiki/02.-Tecnologias-Utilizadas)
    - Conheça as tecnologias e ferramentas escolhidas para o desenvolvimento do FitFlow, incluindo frontend, backend e autenticação.
 
-# Como Contribuir
+# Como Contribuir 🤝
 
 Você é bem-vindo para contribuir para a Wiki do FitFlow! Caso queira adicionar informações, correções ou novos tópicos, siga estas etapas:
 
-1. Faça um clone deste repositório
-2. Crie um branch para as suas alterações: `git checkout -b minha-contribuicao`.
+1. Faça um fork deste repositório.
+2. Crie uma branch para suas alterações: `git checkout -b minha-contribuicao`.
 3. Faça suas modificações e adições.
-4. Faça commits das suas mudanças: `git commit -m 'Adiciona novos recursos'`.
-5. Faça um push para o seu branch: `git push origin minha-contribuicao`.
+4. Commit suas mudanças: `git commit -m 'Adiciona informações sobre [assunto]'`.
+5. Push para o seu fork: `git push origin minha-contribuicao`.
 6. Abra um pull request neste repositório.
 
-Agradecemos por contribuir para a Wiki do FitFlow e ajudar a tornar este projeto ainda mais valioso para a comunidade!
+Agradecemos por contribuir para a Wiki do FitFlow e ajudar a tornar este projeto ainda mais valioso para a comunidade! 👏
